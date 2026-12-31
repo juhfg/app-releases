@@ -1,0 +1,13 @@
+{
+  "manifest_version": 1,
+  "generation": "20261231-1",
+  "content_schema": 1,
+  "packs": [
+    {
+      "id": "main",
+      "url": "https://github.com/juhfg/app-releases/releases/download/soramizu-20261231-1/main.pck",
+      "size": 1348470364,
+      "sha256": "2166d4ed25e9bcc551cd96c0f7105ff559cb96ec11c22060897aae613b885b4b"
+    }
+  ]
+}
